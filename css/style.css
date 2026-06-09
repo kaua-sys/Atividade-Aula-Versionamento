@@ -1,7 +1,11 @@
 #geral{
     width: 600px;
-    min-width: 600px;
+    min-width: 800px;
     background-color: darkgoldenrod;
     margin: 20px;
     padding: 20px;
+}
+
+body{
+    background-color: forestgreen;
 }
